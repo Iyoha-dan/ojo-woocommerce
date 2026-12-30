@@ -1,0 +1,21 @@
+{
+  "name": "ojo-woocommerce",
+  "version": "1.0.0",
+  "description": "A demo WooCommerce shop with a custom field plugin and block theme",
+  "scripts": {
+    "start": "node start.mjs",
+    "test:shop": "playwright test --project=shopper --grep-invert sideways --output=test-results/shop",
+    "test:widths": "playwright test --project=shopper --grep sideways --output=test-results/widths",
+    "test:owner": "playwright test --project=owner --output=test-results/owner",
+    "pretest:shop": "node tests/ready.mjs",
+    "pretest:widths": "node tests/ready.mjs",
+    "pretest:owner": "node tests/ready.mjs"
+  },
+  "author": "Daniel Iyoha",
+  "license": "GPL-2.0-or-later",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@wp-playground/cli": "^3.1.73"
+  }
+}

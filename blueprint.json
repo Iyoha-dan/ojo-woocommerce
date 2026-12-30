@@ -1,0 +1,15 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": { "title": "Òjò demo shop", "author": "Iyoha-dan", "description": "A WooCommerce shop with a custom field plugin and block theme" },
+  "landingPage": "/product/harmattan/",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "features": { "networking": true },
+  "login": true,
+  "steps": [
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "woocommerce" } },
+    { "step": "installPlugin", "pluginData": { "resource": "git:directory", "url": "https://github.com/Iyoha-dan/ojo-woocommerce", "ref": "main", "refType": "branch", "path": "plugin/scent-timeline" }, "options": { "targetFolderName": "scent-timeline" } },
+    { "step": "installTheme", "themeData": { "resource": "git:directory", "url": "https://github.com/Iyoha-dan/ojo-woocommerce", "ref": "main", "refType": "branch", "path": "theme/ojo" }, "options": { "targetFolderName": "ojo", "activate": true } },
+    { "step": "writeFiles", "writeToPath": "/wordpress/wp-content/ojo-demo", "filesTree": { "resource": "git:directory", "url": "https://github.com/Iyoha-dan/ojo-woocommerce", "ref": "main", "refType": "branch", "path": "demo" } },
+    { "step": "runPHP", "code": "<?php require '/wordpress/wp-content/ojo-demo/seed.php';" }
+  ]
+}

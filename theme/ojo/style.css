@@ -1,0 +1,41 @@
+/*
+Theme Name: Òjò
+Description: A small block theme for the Òjò demo shop.
+Author: Daniel Iyoha
+Version: 1.0.0
+Requires at least: 6.6
+Requires PHP: 7.4
+License: GPL-2.0-or-later
+Text Domain: ojo
+*/
+
+.skip-link:focus { z-index: 10; }
+a, button, select, input { touch-action: manipulation; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+h1, h2 { text-wrap: balance; }
+
+/* Home picture: the tall one on phones, the wide one on bigger screens. */
+.ojo-hero { position: relative; margin-block-start: 0; }
+.ojo-hero img { display: block; width: 100%; height: min(78svh, 760px); object-fit: cover; }
+.ojo-hero__words { position: absolute; inset: clamp(1.5rem, 5vw, 4rem) var(--wp--preset--spacing--side) auto; }
+.ojo-hero h1 { max-width: 13em; margin: 0; }
+
+.ojo-bar.ojo-bar { padding-inline: var(--wp--preset--spacing--side); }
+
+/* Product cards: as many columns as fit, two at least from 320px. */
+.ojo-shop .wc-block-product-template { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(46%, 15rem), 1fr)); gap: 2.5rem clamp(.75rem, 2vw, 1.75rem); }
+.ojo-shop .wc-block-product-template > li { width: auto; max-width: none; margin: 0; }
+.ojo-shop img { aspect-ratio: 4 / 5; width: 100%; height: auto; object-fit: cover; }
+.ojo-shop .wp-block-post-title a { text-decoration: none; }
+.ojo-shop .wp-block-post-title a:hover { text-decoration: underline; }
+
+/* Product page: picture beside the words when there is room for both. */
+.ojo-product { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: clamp(1.5rem, 5vw, 5rem); align-items: start; }
+.ojo-product > * { min-width: 0; margin-block: 0; }
+.ojo-product__picture img { width: 100%; height: auto; display: block; }
+@media (min-width: 56rem) { .ojo-product__picture { position: sticky; top: 1.5rem; } }
+.ojo-product .variations th { text-align: start; padding-inline-end: 1rem; }
+.ojo-product select, .ojo-product .qty { min-height: 3rem; font: inherit; color: inherit; border: 1px solid var(--wp--preset--color--line); background-color: #fff; padding-inline: .75rem; }
+.woocommerce .ojo-product .variations td select { height: 3rem; padding-block: 0; padding-inline-end: 2.5rem; line-height: 1.5; }
+.ojo-product .single_add_to_cart_button { min-height: 3rem; }
+.ojo-product .reset_variations { margin-inline-start: .75rem; }

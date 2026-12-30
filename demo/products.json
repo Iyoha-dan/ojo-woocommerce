@@ -1,0 +1,232 @@
+[
+  {
+    "slug": "perfume",
+    "name": "Òjò perfume",
+    "line": "Bitter orange, ginger lily, wet earth",
+    "description": "Smells like the rain just reached Lagos. It opens bright and dusty, turns cool and green, then settles into warm, wet earth.",
+    "image": "cardDry",
+    "alt": "Òjò perfume, a round glass bottle with a clay ball for a cap, on dry red ground",
+    "wear": "perfume",
+    "scent": [
+      "Bitter orange, crushed leaf, dry dust",
+      "Rain air, ginger lily, wet leaves",
+      "Wet earth, vetiver, warm clay"
+    ],
+    "care": "Flammable. Keep it away from heat and out of direct sun.",
+    "sizes": [
+      {
+        "label": "50 ml",
+        "price": 68000
+      },
+      {
+        "label": "100 ml",
+        "price": 110000
+      }
+    ]
+  },
+  {
+    "slug": "harmattan",
+    "name": "Harmattan",
+    "line": "Kola nut, cedar, tobacco leaf, honey",
+    "description": "December in Lagos, when the wind turns dry and the light goes gold. Kola nut and cedar first, then tobacco leaf and a little honey.",
+    "image": "cardHarmattan",
+    "alt": "Harmattan perfume, a square glass column twisted by the wind, standing in golden dust",
+    "wear": "perfume",
+    "scent": [
+      "Kola nut, dry cedar",
+      "Tobacco leaf, warm dust",
+      "Honey, cedar"
+    ],
+    "care": "Flammable. Keep it away from heat and out of direct sun.",
+    "sizes": [
+      {
+        "label": "50 ml",
+        "price": 68000
+      },
+      {
+        "label": "100 ml",
+        "price": 110000
+      }
+    ]
+  },
+  {
+    "slug": "third-mainland",
+    "name": "Third Mainland",
+    "line": "Sea salt, black pepper, driftwood",
+    "description": "Driving home over the lagoon at dusk with the windows down. Salt air and black pepper, then driftwood still warm from the day.",
+    "image": "cardBridge",
+    "alt": "Third Mainland perfume, a low glass arch filled with deep blue, at dusk",
+    "wear": "perfume",
+    "scent": [
+      "Sea salt, black pepper",
+      "Lagoon air, driftwood",
+      "Warm driftwood"
+    ],
+    "care": "Flammable. Keep it away from heat and out of direct sun.",
+    "sizes": [
+      {
+        "label": "50 ml",
+        "price": 68000
+      },
+      {
+        "label": "100 ml",
+        "price": 110000
+      }
+    ]
+  },
+  {
+    "slug": "night-market",
+    "name": "Night Market",
+    "line": "Roasted corn, ginger, palm sugar, smoke",
+    "description": "Lamps, smoke and something sweet on the fire. Roasted corn and ginger first, then palm sugar and a thread of smoke.",
+    "image": "cardLantern",
+    "alt": "Night Market perfume, a six-sided glass lantern filled with amber, under a night sky",
+    "wear": "perfume",
+    "scent": [
+      "Roasted corn, ginger",
+      "Palm sugar",
+      "A thread of smoke"
+    ],
+    "care": "Flammable. Keep it away from heat and out of direct sun.",
+    "sizes": [
+      {
+        "label": "50 ml",
+        "price": 68000
+      },
+      {
+        "label": "100 ml",
+        "price": 110000
+      }
+    ]
+  },
+  {
+    "slug": "adire",
+    "name": "Adire",
+    "line": "Indigo leaf, violet, white musk",
+    "description": "Indigo cloth hung out to dry after the rain. Green indigo leaf, cool violet, then white musk as soft as washed cotton.",
+    "image": "cardAdire",
+    "alt": "Adire perfume, a pleated glass bottle filled with indigo, wet from the rain",
+    "wear": "perfume",
+    "scent": [
+      "Indigo leaf",
+      "Violet, damp cotton",
+      "White musk"
+    ],
+    "care": "Flammable. Keep it away from heat and out of direct sun.",
+    "sizes": [
+      {
+        "label": "50 ml",
+        "price": 68000
+      },
+      {
+        "label": "100 ml",
+        "price": 110000
+      }
+    ]
+  },
+  {
+    "slug": "clearing-rain",
+    "name": "Clearing Rain",
+    "line": "Lime peel, cool rain, clean cotton",
+    "description": "The hour after the rain, when the air feels washed. Sharp lime first, then something cool and clean, like cotton dried outside.",
+    "image": "canRain",
+    "alt": "Silver Clearing Rain can with pressed rain lines under a clearing sky",
+    "wear": "spray",
+    "scent": [
+      "Lime peel",
+      "Cool rain",
+      "Clean cotton"
+    ],
+    "care": "Flammable, and under pressure. Keep it away from heat, fire and direct sun.",
+    "sizes": [
+      {
+        "label": "150 ml",
+        "price": 14500
+      }
+    ]
+  },
+  {
+    "slug": "storm-sky",
+    "name": "Storm Sky",
+    "line": "Ginger lily, cold air, wet leaves",
+    "description": "The moment the sky turns dark and the breeze goes cold. Ginger lily and wet leaves, fresh without being sweet.",
+    "image": "canSky",
+    "alt": "Dark blue Storm Sky can standing in the rain",
+    "wear": "spray",
+    "scent": [
+      "Cold air",
+      "Ginger lily",
+      "Wet leaves"
+    ],
+    "care": "Flammable, and under pressure. Keep it away from heat, fire and direct sun.",
+    "sizes": [
+      {
+        "label": "150 ml",
+        "price": 14500
+      }
+    ]
+  },
+  {
+    "slug": "red-earth",
+    "name": "Red Earth",
+    "line": "Vetiver, warm clay, dry wood",
+    "description": "Warm red ground, just before the first drops land. Dry wood and vetiver over sun-baked clay. The warmest of the five.",
+    "image": "canEarth",
+    "alt": "Red Earth can dipped in red clay on dry ground",
+    "wear": "spray",
+    "scent": [
+      "Dry wood",
+      "Warm clay",
+      "Vetiver"
+    ],
+    "care": "Flammable, and under pressure. Keep it away from heat, fire and direct sun.",
+    "sizes": [
+      {
+        "label": "150 ml",
+        "price": 14500
+      }
+    ]
+  },
+  {
+    "slug": "mango-rain",
+    "name": "Mango Rain",
+    "line": "Green mango, basil, pink pepper",
+    "description": "The first showers of March, while the mangoes are still green. Sharp green mango and basil, with a little pink pepper.",
+    "image": "canMango",
+    "alt": "Yellow Mango Rain can with green mangoes round its foot",
+    "wear": "spray",
+    "scent": [
+      "Green mango",
+      "Basil",
+      "Pink pepper"
+    ],
+    "care": "Flammable, and under pressure. Keep it away from heat, fire and direct sun.",
+    "sizes": [
+      {
+        "label": "150 ml",
+        "price": 14500
+      }
+    ]
+  },
+  {
+    "slug": "zobo-evening",
+    "name": "Zobo Evening",
+    "line": "Hibiscus, clove, orange peel",
+    "description": "A cold glass of zobo as the sun goes down. Hibiscus first, then clove and a curl of orange peel.",
+    "image": "canZobo",
+    "alt": "Deep red Zobo Evening can covered in hibiscus flowers, at sunset",
+    "wear": "spray",
+    "scent": [
+      "Hibiscus",
+      "Clove",
+      "Orange peel"
+    ],
+    "care": "Flammable, and under pressure. Keep it away from heat, fire and direct sun.",
+    "sizes": [
+      {
+        "label": "150 ml",
+        "price": 14500
+      }
+    ]
+  }
+]

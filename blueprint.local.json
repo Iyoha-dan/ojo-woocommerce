@@ -1,0 +1,10 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "steps": [
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "woocommerce" } },
+    { "step": "activatePlugin", "pluginPath": "scent-timeline/scent-timeline.php" },
+    { "step": "activateTheme", "themeFolderName": "ojo" },
+    { "step": "runPHP", "code": "<?php require '/wordpress/wp-content/ojo-demo/seed.php';" }
+  ]
+}

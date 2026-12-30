@@ -1,0 +1,11 @@
+/* Colours come from the theme: currentColor, so it reads on light and dark pages. */
+.scent-timeline { margin-block: 2rem; }
+.scent-timeline__title { margin: 0 0 1rem; font-size: 1.125rem; }
+.scent-timeline ol { margin: 0; padding: 0; list-style: none; }
+.scent-timeline li { position: relative; padding: 0 0 1.25rem 1.75rem; }
+.scent-timeline li:last-child { padding-bottom: 0; }
+/* The drop for each step, and the line that joins it to the next. */
+.scent-timeline li::before { content: ""; position: absolute; left: 0; top: .35em; width: .7rem; height: .7rem; border-radius: 0 50% 50% 50%; rotate: 45deg; background: currentColor; }
+.scent-timeline li:not(:last-child)::after { content: ""; position: absolute; left: calc(.35rem - .5px); top: 1.5em; bottom: -.1em; width: 1px; background: currentColor; opacity: .4; }
+.scent-timeline__time { display: block; font-size: .875rem; }
+.scent-timeline__notes { display: block; font-weight: 600; overflow-wrap: anywhere; }
